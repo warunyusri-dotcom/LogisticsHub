@@ -1,0 +1,8 @@
+{
+  "name": "SiamFreight Logistics Management",
+  "description": "ระบบจัดการและติดตามสถานะการขนส่งสินค้า พร้อมระบบค้นหาและหน้าจัดการข้อมูลสำหรับผู้ดูแลระบบ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
