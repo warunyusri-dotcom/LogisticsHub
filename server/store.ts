@@ -4,7 +4,9 @@ import type { Shipment, ShipmentInput } from '../src/types/shipment.ts';
 import { parseShipmentsCsv, validateShipmentInput } from '../src/utils/shipmentLogic.ts';
 import { SEED_CSV } from './seedData.ts';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = process.env.VERCEL
+  ? path.resolve('/tmp', 'siamfreight-data')
+  : path.resolve(process.cwd(), 'data');
 const DB_PATH = path.resolve(DATA_DIR, 'shipments.json');
 
 if (!DB_PATH.startsWith(DATA_DIR + path.sep)) {
